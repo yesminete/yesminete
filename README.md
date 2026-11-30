@@ -50,5 +50,5 @@
 <h2 align="left">📫 Reach me</h2>
 
 <p align="left">
-<a href="https://www.linkedin.com/in/yesmine-lajmi-cherif-312a821b1/">LinkedIn</a> · <a href="mailto:yesmine.lajmi@gmail.com">yesmine.lajmi@gmail.com</a>
+<a href="https://www.linkedin.com/in/yesmine-lajmi-cherif-312a821b1/">LinkedIn</a> · <a href="mailto:yesmine.lajmicherif@proton.me">yesmine.lajmicherif@proton.me</a>
 </p>
